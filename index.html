@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gza - каршеринг в Тбилиси</title>
+<meta name="description" content="Прототип каршеринга в Тбилиси: машины на карте, бронь, пауза и оплата картой в одном приложении.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700&family=Noto+Sans+Georgian:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/landing.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#top"><span class="ka">გზა</span> Gza</a>
+  <nav aria-label="Разделы страницы">
+    <a href="#how">Как это работает</a>
+    <a href="#tariffs">Тарифы</a>
+    <a href="#faq">Вопросы</a>
+  </nav>
+  <a class="btn small" href="app.html">Открыть приложение</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="word" aria-hidden="true">გზა</p>
+      <h1>Машина в паре минут от вас. По всему Тбилиси.</h1>
+      <p class="lead">Находите свободную машину на карте, бронируйте в одно касание и платите только за минуты. Нужно заскочить в аптеку - поставьте бронь на паузу.</p>
+      <div class="cta">
+        <a class="btn" href="app.html">Открыть приложение</a>
+        <a class="btn ghost" href="#tariffs">Посмотреть тарифы</a>
+      </div>
+      <p class="hint">Справа живой прототип: выберите машину, забронируйте её, поставьте на паузу и оплатите поездку.</p>
+    </div>
+    <div class="phone" aria-label="Прототип приложения">
+      <iframe src="app.html" title="Прототип приложения Gza" loading="lazy"></iframe>
+    </div>
+    <div class="road" aria-hidden="true"></div>
+  </section>
+
+  <section id="how" class="how">
+    <h2>Как это работает</h2>
+    <ol class="steps">
+      <li><h3>Найдите машину</h3><p>Карта показывает свободные машины рядом. Фильтры помогут выбрать класс, коробку, количество мест и уровень топлива.</p></li>
+      <li><h3>Забронируйте</h3><p>Машина ждёт вас бесплатно 10-15 минут, в зависимости от тарифа. Этого хватает, чтобы дойти.</p></li>
+      <li><h3>Поставьте на паузу</h3><p>Остановились по делам - включите паузу. Машину никто не заберёт, а минута стоит в два раза дешевле.</p></li>
+      <li><h3>Завершите и оплатите</h3><p>Оплата списывается с привязанной карты. Чек со всеми минутами сохраняется в разделе «Поездки».</p></li>
+    </ol>
+  </section>
+
+  <section id="tariffs" class="tariffs">
+    <h2>Тарифы</h2>
+    <p class="sub">Цена за минуту, в лари. Без абонентской платы и залога.</p>
+    <div class="table" role="table" aria-label="Тарифы">
+      <div class="tr th" role="row"><span role="columnheader">Класс</span><span role="columnheader">В пути</span><span role="columnheader">Пауза</span><span role="columnheader">Ожидание бесплатно</span><span role="columnheader">Машины</span></div>
+      <div class="tr" role="row"><span role="cell"><i class="dot economy"></i>Эконом</span><span role="cell" class="num">0,45 ₾</span><span role="cell" class="num">0,20 ₾</span><span role="cell">15 мин</span><span role="cell" class="cars">Toyota Prius, Hyundai Elantra, Kia Rio</span></div>
+      <div class="tr" role="row"><span role="cell"><i class="dot comfort"></i>Комфорт</span><span role="cell" class="num">0,65 ₾</span><span role="cell" class="num">0,30 ₾</span><span role="cell">15 мин</span><span role="cell" class="cars">Toyota Camry, Skoda Octavia, Hyundai Tucson, Toyota Sienna</span></div>
+      <div class="tr" role="row"><span role="cell"><i class="dot business"></i>Бизнес</span><span role="cell" class="num">1,10 ₾</span><span role="cell" class="num">0,50 ₾</span><span role="cell">10 мин</span><span role="cell" class="cars">Mercedes-Benz E 200, Tesla Model 3</span></div>
+    </div>
+    <p class="sub">После бесплатного ожидания минута стоит как пауза. Цена фиксируется в момент брони.</p>
+  </section>
+
+  <section class="zone">
+    <div>
+      <h2>Где можно ездить</h2>
+      <p>Начать и завершить поездку можно в Мтацминде, Ваке, Сабуртало, Чугурети, Дидубе, Авлабаре и Ортачале. Выезжать за город можно, но вернуть машину нужно в одном из этих районов.</p>
+    </div>
+    <ul class="districts">
+      <li>Мтацминда</li><li>Ваке</li><li>Сабуртало</li><li>Чугурети</li><li>Дидубе</li><li>Авлабари</li><li>Ортачала</li>
+    </ul>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2>Вопросы</h2>
+    <details><summary>Что нужно, чтобы начать?</summary><p>Водительское удостоверение со стажем от двух лет и банковская карта. Удостоверение проверяется один раз, после этого можно бронировать.</p></details>
+    <details><summary>Сколько раз можно ставить паузу?</summary><p>Сколько нужно. Каждая пауза отдельной строкой попадает в чек, так что видно, сколько она стоила.</p></details>
+    <details><summary>Что если банк отклонит платёж?</summary><p>Поездка останется в разделе «Поездки» со статусом «Отклонён». Её можно оплатить другой картой, а новую бронь получится оформить после оплаты.</p></details>
+    <details><summary>Можно ли отменить бронь?</summary><p>Да. Пока идёт бесплатное ожидание, отмена ничего не стоит. Потом оплачиваются только минуты сверх бесплатных.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="ka">გზა</span>
+  <p>Gza - прототип сервиса каршеринга. Машины, цены и платежи в нём ненастоящие, деньги не списываются.</p>
+</footer>
+</body>
+</html>

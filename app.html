@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gza - приложение</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700&family=Noto+Sans+Georgian:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div id="app">
+  <main>
+    <section id="tab-map" class="tab">
+      <div id="map" aria-label="Карта с машинами"></div>
+      <header class="topbar">
+        <div class="brand"><span class="ka">გზა</span><span class="city">Тбилиси</span></div>
+        <div class="topbar-actions">
+          <button class="chip" id="btn-filters" type="button">Фильтры<span id="filter-count" class="badge" hidden></span></button>
+          <button class="chip" id="btn-view" type="button">Списком</button>
+        </div>
+      </header>
+      <div id="list" class="list" hidden></div>
+      <div id="booking" class="booking" hidden></div>
+    </section>
+
+    <section id="tab-trips" class="tab page" hidden>
+      <h1>Поездки</h1>
+      <div id="trips"></div>
+    </section>
+
+    <section id="tab-profile" class="tab page" hidden>
+      <div id="profile"></div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="Разделы">
+    <button type="button" data-tab="map" class="active"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg>Карта</button>
+    <button type="button" data-tab="trips"><svg viewBox="0 0 24 24"><path d="M5 17h14M7 17l1.5-5h7L17 17M7 17v2m10-2v2M8.5 12 10 8h4l1.5 4"/></svg>Поездки</button>
+    <button type="button" data-tab="profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Профиль</button>
+  </nav>
+
+  <div id="backdrop" class="backdrop" hidden></div>
+  <div id="sheet" class="sheet" role="dialog" aria-modal="true" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+</div>
+<script src="assets/vendor/leaflet/leaflet.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
