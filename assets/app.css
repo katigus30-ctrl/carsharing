@@ -33,6 +33,7 @@ h3 { font-size: 14px; font-weight: 600; margin: 16px 0 8px; }
 /* карта */
 #map { position: absolute; inset: 0; background: #e8ebee; }
 .leaflet-control-attribution { font-size: 10px; }
+.leaflet-tile-pane { filter: grayscale(0.75) brightness(1.04) contrast(0.92); }
 .topbar { position: absolute; z-index: 500; top: 0; left: 0; right: 0; padding: 14px 14px 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; pointer-events: none; }
 .topbar > * { pointer-events: auto; }
 .brand { display: flex; align-items: baseline; gap: 8px; background: var(--ink); color: var(--white); padding: 6px 12px 7px; border-radius: 10px; }
